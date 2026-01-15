@@ -1,0 +1,26 @@
+PROGRAM 1: Welcome Program
+1. Start
+2. Display "Welcome to this C++ Program"
+3. Display "I have corrected all errors for this program."
+4. Prompt user to press Enter to continue
+5. Wait for user input
+6. End
+
+PROGRAM 2: Money Program
+1. Start
+2. Declare a double variable myMoney = 1000.50
+3. Display "Please be sure to correct all syntax errors in this program"
+4. Display "I have corrected all errors for this program."
+5. Display "The total amount of money available is = myMoney"
+6. Prompt user to press Enter to exit
+7. Wait for user input
+8. End
+
+PROGRAM 3: Person Info
+1. Start
+2. Declare strings for firstName, lastName, streetAddress, city, zipCode
+3. Assign fictional values to these variables
+4. Display each value with a label
+5. Prompt user to press Enter to exit
+6. Wait for user input
+7. End
